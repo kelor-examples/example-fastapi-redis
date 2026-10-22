@@ -1,0 +1,35 @@
+{
+  "title": "Redis cache",
+  "category": "Databases",
+  "packages": [
+    {
+      "file": "backend/pyproject.toml",
+      "dependencies": {
+        "redis": ">=8.1.0"
+      },
+      "devDependencies": {
+        "fakeredis": ">=2.40.0"
+      }
+    }
+  ],
+  "addedFiles": [
+    {
+      "source": "cache.py",
+      "target": "backend/app/core/cache.py"
+    }
+  ],
+  "replacements": [
+    {
+      "targetFile": "backend/app/main.py",
+      "placeholder": "# kelor:imports",
+      "value": "from app.core.cache import router as cache_router",
+      "mode": "append"
+    },
+    {
+      "targetFile": "backend/app/main.py",
+      "placeholder": "# kelor:routes",
+      "value": "app.include_router(cache_router, prefix=settings.API_V1_STR)",
+      "mode": "append"
+    }
+  ]
+}
