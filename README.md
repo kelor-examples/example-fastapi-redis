@@ -12,7 +12,7 @@ It is made for the [FastAPI Base](https://github.com/kelor-examples/example-fast
 
 ## Use it
 
-Run a Redis server, set `REDIS_URL` if it is not on the same machine, and use `get_redis()` wherever you need the client:
+Kelor doesn't update the template's `uv.lock`, so run `uv lock` at the project root after generating. Then run a Redis server, set `REDIS_URL` if it is not on the same machine, and use `get_redis()` wherever you need the client:
 
 ```python
 from app.core.cache import get_redis
