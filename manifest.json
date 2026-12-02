@@ -22,14 +22,12 @@
     {
       "targetFile": "backend/app/main.py",
       "placeholder": "# kelor:imports",
-      "value": "from app.core.cache import router as cache_router",
-      "mode": "append"
+      "value": "from app.core.cache import router as cache_router"
     },
     {
       "targetFile": "backend/app/main.py",
       "placeholder": "# kelor:routes",
-      "value": "app.include_router(cache_router, prefix=settings.API_V1_STR)",
-      "mode": "append"
+      "value": "app.include_router(cache_router, prefix=settings.API_V1_STR)"
     }
   ]
 }
