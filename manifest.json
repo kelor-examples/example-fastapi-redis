@@ -5,7 +5,7 @@
     {
       "file": "backend/pyproject.toml",
       "dependencies": {
-        "redis": ">=8.1.0"
+        "redis": ">=5.3.1"
       },
       "devDependencies": {
         "fakeredis": ">=2.40.0"
